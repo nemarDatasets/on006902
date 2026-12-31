@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Profound neuronal differences during Exercise-Induced Hypoalgesia between athletes and non-athletes revealed by functional near-infrared spectroscopy",
-  "description": "This fNIRS dataset captures brain oxygenation changes during exercise-induced hypoalgesia in 22 endurance athletes and 20 non-athletes. Participants completed high-intensity interval training (HIIT) and pressure pain tests while oxyhemoglobin was recorded over the prefrontal, sensorimotor and posterior parietal cortices. The data support comparisons of athlete and non-athlete neural responses to exercise and pain, and how these relate to pain perception.",
-  "methods_description": "Functional near-infrared spectroscopy recorded brain oxygenation over the prefrontal cortex, sensory motor cortices, and posterior parietal cortex during high-intensity interval training and pressure pain testing in athletes and non-athletes.",
+  "description": "This fNIRS dataset examines neuronal changes during exercise-induced hypoalgesia in 22 endurance athletes and 20 non-athletes. Participants completed High-Intensity Interval Training (HIIT) and pressure pain tests while oxyhemoglobin was recorded over the prefrontal, sensory motor, and posterior parietal cortices. The data show group differences in HIIT-related oxygenation changes and in the relationship between pain reduction and prefrontal oxyhemoglobin.",
+  "methods_description": "Brain oxygenation was monitored with functional near-infrared spectroscopy over the prefrontal cortex, sensory motor cortices, and posterior parietal cortex. Participants performed High-Intensity Interval Training (HIIT) and pressure pain tests before and after exercise.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -11,16 +11,13 @@
   },
   "keywords": [
     {
-      "term": "functional near-infrared spectroscopy"
-    },
-    {
       "term": "fNIRS"
     },
     {
       "term": "exercise-induced hypoalgesia"
     },
     {
-      "term": "high-intensity interval training"
+      "term": "High-Intensity Interval Training"
     },
     {
       "term": "Pain",
@@ -28,12 +25,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D010146"
     },
     {
-      "term": "Athletes",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D056352"
+      "term": "athletes"
     },
     {
-      "term": "oxyhemoglobin"
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     }
   ],
   "related_identifiers": [
@@ -51,6 +48,11 @@
       "identifier": "https://nemar.org/dataset/on006902",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1113/jp289766",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -65,8 +67,7 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "09e596ae66db5224e8acde4863a19b120156ba6da067d3d9ff8c77eff6c97a49"
+  "source_hash": "125c9324cac7511bdc8ffe434f30a275082a7ab2178d5920d6ee837a6ba6b5e7"
 }
